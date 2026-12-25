@@ -1,0 +1,22 @@
+{
+  "homepage": "https://www.curseforge.com/minecraft/mc-mods/jolasveinar",
+  "promos": {
+    "26.4-latest": "0.1.0",
+    "26.4-recommended": "0.1.0"
+  },
+  "26.4": {
+    "0.1.0": {
+      "date": "2026-12-25 12:00:00",
+      "changelog": "Initial release (0.1.0).\n\n- Shoe block placeable on windowsills\n- Thirteen-night season clock (SavedData)\n- Nightly shoe resolution: offering → gift, bare → potato (in progress)\n\nEarly development — WinterJam entry.",
+      "version": "0.1.0",
+      "minecraft": "26.4",
+      "modloader": "neoforge",
+      "side": "both",
+      "modid": "jolasveinar",
+      "name": "Jolasveinar",
+      "author": "Sword_Sparks (CoderForkle54)",
+      "license": "MIT (code); art, sound and lang files © Sword_Sparks",
+      "dependencies": []
+    }
+  }
+}
